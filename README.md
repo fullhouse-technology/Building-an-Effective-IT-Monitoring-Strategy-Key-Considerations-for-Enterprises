@@ -57,15 +57,15 @@ Periodic strategy reviews help organizations:
 - Review alert management practices
 - Align monitoring investments with business priorities
 
-## How Fullhouse Technologies Supports IT Advisory
+## How Fullhouse Technologies LLC Supports IT Advisory
 
-Fullhouse Technologies provides advisory services that help organizations assess their technology environments, identify improvement opportunities, and develop practical technology roadmaps.
+Fullhouse Technologies LLC provides advisory services that help organizations assess their technology environments, identify improvement opportunities, and develop practical technology roadmaps.
 
 Its advisory capabilities include monitoring and observability strategy, technology assessments, governance development, vendor and product selection, ITSM platform integration, and operational improvement.
 
 The objective is to provide independent guidance and actionable recommendations aligned with business requirements.
 
-Explore [IT Advisory Services from Fullhouse Technologies](https://fhtechllc.com/services/advisory-services/).
+Explore [IT Advisory Services from Fullhouse Technologies LLC](https://fhtechllc.com/services/advisory-services/).
 
 ## Conclusion
 
